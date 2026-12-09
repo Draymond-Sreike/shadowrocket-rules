@@ -8,14 +8,14 @@
 2. 在 iPhone 的 Safari 里打开下面这个链接，小火箭会自动导入：
 
    ```
-   shadowrocket://config/add/https://raw.githubusercontent.com/Draymond-Sreike/shadowrocket-rules/main/shadowrocket.conf
+   shadowrocket://config/add/https://cdn.jsdelivr.net/gh/Draymond-Sreike/shadowrocket-rules@main/shadowrocket.conf
    ```
 
 3. 首页选中自己的节点，「全局路由」选「配置」，重新连接一次。
 
 ## 更新
 
-配置每月 1 日自动更新。在小火箭「配置」页点这份配置 →「更新配置」，然后重新连接。
+配置会定期更新（镜像有缓存，更新后最多 12 小时生效）。在小火箭「配置」页点这份配置 →「更新配置」，然后重新连接。
 
 ## 为什么海外名单只有几百条
 
